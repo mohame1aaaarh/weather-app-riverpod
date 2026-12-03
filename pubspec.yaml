@@ -1,5 +1,5 @@
 name: weather_app
-description: "A new Flutter project."
+description: "Flutter weather app using Riverpod and Dio with the Open-Meteo API."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -48,11 +48,20 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
 # The following section is specific to Flutter packages.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/4-app_icon.png
+  adaptive_icon_background: assets/icon/6-app_icon_background.png
+  adaptive_icon_foreground: assets/icon/5-app_icon_foreground.png
+  remove_alpha_ios: true
+
 flutter:
 
   # The following line ensures that the Material Icons font is
