@@ -4,6 +4,10 @@ A small Flutter app that shows the current weather for a city. It uses the free
 [Open-Meteo](https://open-meteo.com/) API, so no API key is needed. State is
 handled with Riverpod and network calls with Dio.
 
+<p align="center">
+  <img src="assets/icon/4-app_icon.png" width="120" alt="App icon">
+</p>
+
 <p>
   <img src="docs/screenshots/loading_state.png" width="240" alt="Loading">
   <img src="docs/screenshots/data_state.png" width="240" alt="Weather data">
@@ -17,6 +21,7 @@ handled with Riverpod and network calls with Dio.
 - Loading, data and error states, with a Try again button
 - Refresh button in the app bar
 - Icon that changes with the temperature (hot, mild, cold)
+- Custom app icon (sun behind a cloud), generated with `flutter_launcher_icons`
 
 ## Tech
 
@@ -50,6 +55,7 @@ git clone https://github.com/mohame1aaaarh/weather-app-riverpod.git
 cd weather-app-riverpod
 flutter create .      # generates the platform folders (android, ios, web)
 flutter pub get
+dart run flutter_launcher_icons   # applies the app icon
 flutter run
 ```
 
